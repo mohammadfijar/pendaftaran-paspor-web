@@ -1,0 +1,171 @@
+* {
+box-sizing: border-box;
+}
+
+
+body {
+font-family: 'Segoe UI', Tahoma, sans-serif;
+background: linear-gradient(135deg, #1d2671, #c33764);
+min-height: 100vh;
+margin: 0;
+padding: 0;
+}
+
+
+.container {
+max-width: 1000px;
+margin: 40px auto;
+background: #ffffff;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+h1 {
+text-align: center;
+margin-bottom: 20px;
+color: #333;
+}
+
+
+form {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 10px;
+}
+
+
+form input {
+padding: 10px;
+border-radius: 6px;
+border: 1px solid #ccc;
+}
+
+
+button {
+padding: 10px;
+border-radius: 6px;
+border: none;
+cursor: pointer;
+font-weight: bold;
+}
+
+
+button[type="submit"] {
+background: #1d2671;
+color: white;
+}
+
+
+button[type="submit"]:hover {
+background: #151a4d;
+}
+
+
+#search {
+width: 100%;
+padding: 10px;
+margin: 20px 0;
+border-radius: 6px;
+border: 1px solid #ccc;
+}
+
+/* HEADER */
+.header {
+text-align: center;
+margin-bottom: 20px;
+}
+
+.subtitle {
+color: #666;
+font-size: 14px;
+}
+
+/* STAT CARD */
+.stats {
+display: flex;
+gap: 15px;
+margin-bottom: 20px;
+}
+
+.stat-card {
+flex: 1;
+background: linear-gradient(135deg, #1d2671, #c33764);
+color: white;
+padding: 15px;
+border-radius: 10px;
+text-align: center;
+transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+transform: translateY(-5px) scale(1.03);
+}
+
+.stat-card span {
+font-size: 28px;
+font-weight: bold;
+}
+
+/* TABLE */
+.table-wrapper {
+overflow-x: auto;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th, td {
+padding: 12px;
+border-bottom: 1px solid #ddd;
+text-align: center;
+}
+
+thead {
+background: #1d2671;
+color: white;
+}
+
+tbody tr {
+transition: background 0.3s, transform 0.2s;
+}
+
+tbody tr:hover {
+background: #f3f3f3;
+transform: scale(1.01);
+}
+
+/* BUTTON AKSI */
+.btn-edit {
+background: #ffc107;
+margin-right: 5px;
+}
+
+.btn-delete {
+background: #dc3545;
+color: white;
+}
+
+.btn-edit:hover,
+.btn-delete:hover {
+opacity: 0.8;
+}
+
+/* ANIMASI ROW */
+.fade-in {
+animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(10px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}

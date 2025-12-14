@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Aplikasi Pendaftaran Paspor</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>🛂 Aplikasi Pendaftaran Paspor</h1>
+        <p class="subtitle">Sistem CRUD sederhana berbasis JavaScript & LocalStorage</p>
+    </header>
+
+    <!-- STAT -->
+    <section class="stats">
+        <div class="stat-card">
+            <span id="total">0</span>
+            <small>Total Data</small>
+        </div>
+        <div class="stat-card">
+            <span id="clock">--:--:--</span>
+            <small>Waktu</small>
+        </div>
+    </section>
+
+    <!-- FORM -->
+    <form id="passportForm">
+        <input type="text" id="noDaftar" placeholder="Nomor Daftar" required>
+        <input type="text" id="nama" placeholder="Nama Pemohon" required>
+        <input type="date" id="tanggal" required>
+        <input type="text" id="alamat" placeholder="Alamat" required>
+        <button type="submit">Simpan Data</button>
+    </form>
+
+    <!-- SEARCH -->
+    <input type="text" id="search" placeholder="🔍 Cari berdasarkan nama atau nomor daftar">
+
+    <!-- TABLE -->
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No Daftar</th>
+                    <th>Nama</th>
+                    <th>Tanggal</th>
+                    <th>Alamat</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
